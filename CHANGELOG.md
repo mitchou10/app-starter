@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.1-rc](https://github.com/mitchou10/app-starter/compare/v0.5.0...v0.5.1-rc) (2026-12-03)
+
+
+### Dependencies
+
+* bump python from 3.13-slim to 3.15-slim in /backend ([c381e0a](https://github.com/mitchou10/app-starter/commit/c381e0aa76b6fa791cb9876dc018b23b29099a81))
+* bump the npm group across 1 directory with 18 updates ([b733e9b](https://github.com/mitchou10/app-starter/commit/b733e9b51c41252fa8252530ba23a4cf7a9a258b))
+
 ## [0.5.0](https://github.com/mitchou10/app-starter/compare/v0.4.0...v0.5.0) (2026-11-04)
 
 
