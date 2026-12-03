@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1-rc](https://github.com/mitchou10/app-starter/compare/backend-v0.4.0...backend-v0.4.1-rc) (2026-12-03)
+
+
+### Dependencies
+
+* bump python from 3.13-slim to 3.15-slim in /backend ([c381e0a](https://github.com/mitchou10/app-starter/commit/c381e0aa76b6fa791cb9876dc018b23b29099a81))
+
 ## [0.4.0](https://github.com/mitchou10/app-starter/compare/backend-v0.3.0...backend-v0.4.0) (2026-11-04)
 
 

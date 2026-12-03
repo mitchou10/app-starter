@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1-rc](https://github.com/mitchou10/app-starter/compare/frontend-v0.4.0...frontend-v0.4.1-rc) (2026-12-03)
+
+
+### Dependencies
+
+* bump the npm group across 1 directory with 18 updates ([b733e9b](https://github.com/mitchou10/app-starter/commit/b733e9b51c41252fa8252530ba23a4cf7a9a258b))
+
 ## [0.4.0](https://github.com/mitchou10/app-starter/compare/frontend-v0.3.0...frontend-v0.4.0) (2026-11-04)
 
 
