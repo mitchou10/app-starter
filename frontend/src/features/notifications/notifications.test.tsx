@@ -202,7 +202,7 @@ it('is in French too, with its plurals', async () => {
 
 it('is on every page of the app, not only on the notifications page', async () => {
   await open('/settings', many(2))
-  expect(screen.getByRole('button', { name: 'Open the user menu, 2 unread notifications' })).toBeInTheDocument()
+  expect(await screen.findByRole('button', { name: 'Open the user menu, 2 unread notifications' })).toBeInTheDocument()
 })
 
 it('shows a new notification without a reload: the count is asked again every 30 seconds', async () => {
