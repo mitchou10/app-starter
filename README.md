@@ -30,6 +30,23 @@ cd backend && uv sync && uv run pytest   # needs the test database, see Backend 
 cd frontend && pnpm install && pnpm test
 ```
 
+### Pre-commit
+
+[pre-commit](https://pre-commit.com) runs the quick checks of the CI before each commit (`.pre-commit-config.yaml`). Install it once per clone:
+
+```bash
+pre-commit install --install-hooks   # pipx install pre-commit, or: uv tool install pre-commit
+```
+
+| When | Check |
+|---|---|
+| Message of the commit | `commitlint`: conventional commits, same types and 100-character limit as the `lint-commits` job (`commitlint.config.mjs`) |
+| Python files committed | `ruff check --fix` and `ruff format` (version of `backend/uv.lock`, rules of `backend/pyproject.toml`) |
+| Python files of `backend/app` committed | `ty check app`, as the `backend-typecheck` job runs it. Needs `uv sync` |
+| Frontend files committed | `pnpm typecheck` (`tsc`): there is no ESLint, the type check is the lint. Needs `pnpm install` |
+
+Run everything by hand with `pre-commit run --all-files`. Bump the versions with `pre-commit autoupdate`; keep the `ruff` one equal to `uv.lock`.
+
 ## Backend
 
 FastAPI, fully async (SQLAlchemy 2 + asyncpg, aioboto3), with small layers that each only know the one below:

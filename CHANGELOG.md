@@ -1,16 +1,38 @@
 # Changelog
 
-## [0.5.1](https://github.com/mitchou10/app-starter/compare/v0.5.0...v0.5.1) (2026-12-08)
+## [0.6.0-rc.2](https://github.com/mitchou10/app-starter/compare/v0.5.1-rc.2...v0.6.0-rc.2) (2026-12-08)
+
+
+### Features
+
+* show the version of the backend and of the frontend in the profile ([a2e4466](https://github.com/mitchou10/app-starter/commit/a2e44660619ed5877f1ee7237b919ebb032a9320))
+
+## [0.5.1-rc.2](https://github.com/mitchou10/app-starter/compare/v0.5.1-rc.1...v0.5.1-rc.2) (2026-12-08)
 
 
 ### Bug Fixes
 
-* **frontend:** override cross-spawn to fix the Trivy findings and wait for the badge in its test ([2c00aeb](https://github.com/mitchou10/app-starter/commit/2c00aebed56bd7f5d7b06596db736963b650acb0))
+* **backend:** use the new name of the ty rule in the ignore comment ([184ed84](https://github.com/mitchou10/app-starter/commit/184ed848f99162d21a7eefe83cb211538a481cf9))
 
 
 ### Dependencies
 
-* bump node from 22-alpine to 25-alpine in /frontend ([e77216e](https://github.com/mitchou10/app-starter/commit/e77216e840081065a01f67b11b30c325e9736a72))
+* bump the python group across 1 directory with 8 updates ([d553718](https://github.com/mitchou10/app-starter/commit/d553718e9e36427319d1096f99cacd8533990090))
+
+## [0.5.1-rc.1](https://github.com/mitchou10/app-starter/compare/v0.5.1-rc...v0.5.1-rc.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **backend:** upgrade the Debian packages of the runtime image to clear the Trivy findings ([d013d35](https://github.com/mitchou10/app-starter/commit/d013d35b67a4fab07562eee74395d1030ca91a81))
+
+## [0.5.1-rc](https://github.com/mitchou10/app-starter/compare/v0.5.0...v0.5.1-rc) (2026-12-03)
+
+
+### Dependencies
+
+* bump python from 3.13-slim to 3.15-slim in /backend ([c381e0a](https://github.com/mitchou10/app-starter/commit/c381e0aa76b6fa791cb9876dc018b23b29099a81))
+* bump the npm group across 1 directory with 18 updates ([b733e9b](https://github.com/mitchou10/app-starter/commit/b733e9b51c41252fa8252530ba23a4cf7a9a258b))
 
 ## [0.5.0](https://github.com/mitchou10/app-starter/compare/v0.4.0...v0.5.0) (2026-11-04)
 
