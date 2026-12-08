@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1-rc.1](https://github.com/mitchou10/app-starter/compare/backend-v0.4.1-rc...backend-v0.4.1-rc.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **backend:** upgrade the Debian packages of the runtime image to clear the Trivy findings ([d013d35](https://github.com/mitchou10/app-starter/commit/d013d35b67a4fab07562eee74395d1030ca91a81))
+
 ## [0.4.1-rc](https://github.com/mitchou10/app-starter/compare/backend-v0.4.0...backend-v0.4.1-rc) (2026-12-03)
 
 
