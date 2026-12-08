@@ -24,6 +24,10 @@ EXPOSE 8000
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
 
 FROM python:3.15-slim AS runtime
+# Pull the Debian security fixes the base image does not have yet (openssl, zstd).
+RUN apt-get update \
+ && apt-get upgrade -y --no-install-recommends \
+ && rm -rf /var/lib/apt/lists/*
 # pip is a build tool: the runtime image never installs anything.
 RUN python -m pip uninstall -y pip
 RUN useradd --create-home --uid 1000 app
