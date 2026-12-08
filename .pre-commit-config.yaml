@@ -20,6 +20,16 @@ repos:
       - id: ruff-format
         files: ^backend/
 
+  # Python type check, as the backend-typecheck job of the CI runs it (the version of ty is the one of uv.lock).
+  - repo: local
+    hooks:
+      - id: backend-typecheck
+        name: backend typecheck (ty)
+        entry: uv run --directory backend ty check app
+        language: system
+        files: ^backend/(app/.*\.py|pyproject\.toml|uv\.lock)$
+        pass_filenames: false
+
   # Frontend: there is no ESLint in the project, the type check is its lint (a few seconds).
   - repo: local
     hooks:
