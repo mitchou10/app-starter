@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.5.1](https://github.com/mitchou10/app-starter/compare/v0.5.0...v0.5.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **frontend:** override cross-spawn to fix the Trivy findings and wait for the badge in its test ([2c00aeb](https://github.com/mitchou10/app-starter/commit/2c00aebed56bd7f5d7b06596db736963b650acb0))
+
+
+### Dependencies
+
+* bump node from 22-alpine to 25-alpine in /frontend ([e77216e](https://github.com/mitchou10/app-starter/commit/e77216e840081065a01f67b11b30c325e9736a72))
+
 ## [0.5.0](https://github.com/mitchou10/app-starter/compare/v0.4.0...v0.5.0) (2026-11-04)
 
 
