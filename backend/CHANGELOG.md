@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.4.1-rc.2](https://github.com/mitchou10/app-starter/compare/backend-v0.4.1-rc.1...backend-v0.4.1-rc.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **backend:** use the new name of the ty rule in the ignore comment ([184ed84](https://github.com/mitchou10/app-starter/commit/184ed848f99162d21a7eefe83cb211538a481cf9))
+
+
+### Dependencies
+
+* bump the python group across 1 directory with 8 updates ([d553718](https://github.com/mitchou10/app-starter/commit/d553718e9e36427319d1096f99cacd8533990090))
+
 ## [0.4.1-rc.1](https://github.com/mitchou10/app-starter/compare/backend-v0.4.1-rc...backend-v0.4.1-rc.1) (2026-12-08)
 
 
