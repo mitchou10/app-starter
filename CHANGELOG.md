@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0-rc.2](https://github.com/mitchou10/app-starter/compare/v0.5.1-rc.2...v0.6.0-rc.2) (2026-12-08)
+
+
+### Features
+
+* show the version of the backend and of the frontend in the profile ([a2e4466](https://github.com/mitchou10/app-starter/commit/a2e44660619ed5877f1ee7237b919ebb032a9320))
+
 ## [0.5.1-rc.2](https://github.com/mitchou10/app-starter/compare/v0.5.1-rc.1...v0.5.1-rc.2) (2026-12-08)
 
 
