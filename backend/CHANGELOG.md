@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.5.0](https://github.com/mitchou10/app-starter/compare/backend-v0.4.0...backend-v0.5.0) (2026-12-08)
+
+
+### Features
+
+* show the version of the backend and of the frontend in the profile ([a2e4466](https://github.com/mitchou10/app-starter/commit/a2e44660619ed5877f1ee7237b919ebb032a9320))
+
+
+### Bug Fixes
+
+* **backend:** upgrade the Debian packages of the runtime image to clear the Trivy findings ([d013d35](https://github.com/mitchou10/app-starter/commit/d013d35b67a4fab07562eee74395d1030ca91a81))
+* **backend:** use the new name of the ty rule in the ignore comment ([184ed84](https://github.com/mitchou10/app-starter/commit/184ed848f99162d21a7eefe83cb211538a481cf9))
+
+
+### Dependencies
+
+* bump python from 3.13-slim to 3.15-slim in /backend ([c381e0a](https://github.com/mitchou10/app-starter/commit/c381e0aa76b6fa791cb9876dc018b23b29099a81))
+* bump the python group across 1 directory with 8 updates ([d553718](https://github.com/mitchou10/app-starter/commit/d553718e9e36427319d1096f99cacd8533990090))
+
 ## [0.5.0-rc.2](https://github.com/mitchou10/app-starter/compare/backend-v0.4.1-rc.2...backend-v0.5.0-rc.2) (2026-12-08)
 
 
