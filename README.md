@@ -209,6 +209,10 @@ React 19 + TypeScript on Vite, styled with [Tailwind CSS](https://tailwindcss.co
   `src/i18n/index.ts`.
 - Landing page and home page texts: `src/i18n/locales/pages/<language>.json` (`landing` and `appHome`), nothing else
   to touch to reword them. To add or remove a feature card, edit `src/features/landing/content.ts` too.
+- Application name: `name` in `src/app.config.json` (header, sidebar, footer, browser tab). Any translation can use
+  `{{appName}}`. Rebuild the image to apply it; with `docker compose`, run `up --build` so the tab title follows.
+  Two other places are independent: `APP_NAME` of the backend (title of the API docs) and `displayName` /
+  `displayNameHtml` in `docker/keycloak/realm-app.json` (login page in local development).
 - `/api` is proxied to the backend (`BACKEND_URL`), so the session cookie stays on the page's own origin.
 
 ### Structure, routing and layouts

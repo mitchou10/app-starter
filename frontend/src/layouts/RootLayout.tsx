@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Outlet } from 'react-router'
+import { APP_NAME } from '@/appName'
 import { AuthButton } from '@/components/AuthButton'
 import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { Footer } from '@/features/landing/Footer'
@@ -14,7 +15,7 @@ export function RootLayout() {
   return (
     <>
       <ScrollToHash />
-      <Header brand={t('app.title')} nav={NAV.map(({ key, to }) => ({ label: t(`nav.${key}`), to }))}>
+      <Header brand={APP_NAME} nav={NAV.map(({ key, to }) => ({ label: t(`nav.${key}`), to }))}>
         <LanguageSwitcher />
         <AuthButton />
       </Header>

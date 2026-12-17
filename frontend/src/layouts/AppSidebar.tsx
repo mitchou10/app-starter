@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Link, useLocation } from 'react-router'
+import { APP_NAME } from '@/appName'
 import { UserMenu } from '@/components/UserMenu'
 import {
   Sidebar,
@@ -16,14 +17,13 @@ import { APP_NAV } from './appNav'
 
 /** Brand on top, navigation in the middle, profile at the bottom. */
 export function AppSidebar() {
-  const { t } = useTranslation()
   const { pathname } = useLocation()
 
   return (
     <Sidebar>
       <SidebarHeader>
         <Link to="/app" className="px-2 py-1.5 text-lg font-semibold">
-          {t('app.title')}
+          {APP_NAME}
         </Link>
       </SidebarHeader>
 

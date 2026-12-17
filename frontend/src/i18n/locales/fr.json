@@ -1,7 +1,4 @@
 {
-  "app": {
-    "title": "App"
-  },
   "auth": {
     "signIn": "Se connecter",
     "required": "Vous devez vous connecter pour voir cette page.",
@@ -12,7 +9,7 @@
     "en": "English",
     "fr": "Français"
   },
-  "footer": "© {{year}} App. Tous droits réservés.",
+  "footer": "© {{year}} {{appName}}. Tous droits réservés.",
   "nav": {},
   "notFound": {
     "title": "Page introuvable",

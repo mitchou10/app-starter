@@ -7,8 +7,17 @@ import { defineConfig } from 'vitest/config'
 // The version of package.json (release-please bumps it), known at build time.
 const { version } = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string }
 
+// The name of the application, also used by the app itself (src/appName.ts).
+const { name } = JSON.parse(readFileSync(new URL('./src/app.config.json', import.meta.url), 'utf8')) as { name: string }
+const escapeHtml = (text: string) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [
+    react(),
+    tailwindcss(),
+    // A function as replacement: a `$` in the name stays a `$`.
+    { name: 'app-name', transformIndexHtml: (html) => html.replace('%APP_NAME%', () => escapeHtml(name)) },
+  ],
   define: { __APP_VERSION__: JSON.stringify(version) },
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   server: {
