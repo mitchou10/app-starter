@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.0](https://github.com/mitchou10/app-starter/compare/v0.6.1...v0.7.0) (2026-12-17)
+
+
+### Features
+
+* move the landing and home page texts into their own files ([7a84d8b](https://github.com/mitchou10/app-starter/commit/7a84d8bbdeb61ac4a7d1bf06f06784344456eae9))
+* set the application name in a single place ([#47](https://github.com/mitchou10/app-starter/issues/47)) ([cb3709d](https://github.com/mitchou10/app-starter/commit/cb3709d4b8a91db5ee64639446422ea4626ec133))
+
 ## [0.7.0-rc](https://github.com/mitchou10/app-starter/compare/v0.6.1...v0.7.0-rc) (2026-12-17)
 
 
