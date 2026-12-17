@@ -207,6 +207,8 @@ React 19 + TypeScript on Vite, styled with [Tailwind CSS](https://tailwindcss.co
 - Translations: [react-i18next](https://react.i18next.com), files in `src/i18n/locales/` (`en`, `fr`). The language
   is the saved choice, else the browser's, else English. Add a language by adding its file and listing it in
   `src/i18n/index.ts`.
+- Landing page and home page texts: `src/i18n/locales/pages/<language>.json` (`landing` and `appHome`), nothing else
+  to touch to reword them. To add or remove a feature card, edit `src/features/landing/content.ts` too.
 - Application name: `name` in `src/app.config.json` (header, sidebar, footer, browser tab). Any translation can use
   `{{appName}}`. Rebuild the image to apply it; with `docker compose`, run `up --build` so the tab title follows.
   Two other places are independent: `APP_NAME` of the backend (title of the API docs) and `displayName` /
