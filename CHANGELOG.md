@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1-rc.2](https://github.com/mitchou10/app-starter/compare/v0.6.1-rc.1...v0.6.1-rc.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* build release images without the layer cache ([c527233](https://github.com/mitchou10/app-starter/commit/c52723335860e9e0aedced3a66eb95e774fa93bf))
+
 ## [0.6.1-rc.1](https://github.com/mitchou10/app-starter/compare/v0.6.1-rc...v0.6.1-rc.1) (2026-12-17)
 
 
