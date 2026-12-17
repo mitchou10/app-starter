@@ -1,7 +1,4 @@
 {
-  "app": {
-    "title": "App"
-  },
   "auth": {
     "signIn": "Sign in",
     "required": "You need to sign in to see this page.",
@@ -47,7 +44,7 @@
       }
     }
   },
-  "footer": "© {{year}} App. All rights reserved.",
+  "footer": "© {{year}} {{appName}}. All rights reserved.",
   "nav": {},
   "notFound": {
     "title": "Page not found",

@@ -1,6 +1,7 @@
 import i18n from 'i18next'
 import LanguageDetector from 'i18next-browser-languagedetector'
 import { initReactI18next } from 'react-i18next'
+import { APP_NAME } from '@/appName'
 import en from './locales/en.json'
 import fr from './locales/fr.json'
 
@@ -16,7 +17,8 @@ void i18n
     // fr-FR -> fr
     nonExplicitSupportedLngs: true,
     fallbackLng: 'en',
-    interpolation: { escapeValue: false }, // React already escapes
+    // {{appName}} can be used in any text. React already escapes.
+    interpolation: { escapeValue: false, defaultVariables: { appName: APP_NAME } },
     detection: { caches: ['localStorage'] },
   })
 
