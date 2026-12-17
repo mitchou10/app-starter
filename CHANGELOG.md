@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.6.1](https://github.com/mitchou10/app-starter/compare/v0.6.0...v0.6.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* build release images without the layer cache ([2a21f2d](https://github.com/mitchou10/app-starter/commit/2a21f2d55c9022493ce36fdd7c9cadd2ba76cf97))
+
+
+### Dependencies
+
+* bump the npm group in /frontend with 8 updates ([db99a18](https://github.com/mitchou10/app-starter/commit/db99a18acfb3d083a264f633b8e82e8373fe20fc))
+* bump the npm group in /frontend with 8 updates ([4a3d503](https://github.com/mitchou10/app-starter/commit/4a3d503866895a59894c9482596f33bf4866e023))
+* bump the python group in /backend with 4 updates ([427e56b](https://github.com/mitchou10/app-starter/commit/427e56b2fd1a44496015b3e21a2cfbdcfcc25c90))
+
 ## [0.6.1-rc.1](https://github.com/mitchou10/app-starter/compare/v0.6.1-rc...v0.6.1-rc.1) (2026-12-17)
 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/mitchou10/app-starter/compare/backend-v0.5.0...backend-v0.5.1) (2026-12-17)
+
+
+### Dependencies
+
+* bump the python group in /backend with 4 updates ([427e56b](https://github.com/mitchou10/app-starter/commit/427e56b2fd1a44496015b3e21a2cfbdcfcc25c90))
+
 ## [0.5.1-rc](https://github.com/mitchou10/app-starter/compare/backend-v0.5.0...backend-v0.5.1-rc) (2026-12-17)
 
 
