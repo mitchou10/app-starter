@@ -2,6 +2,7 @@ import { screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { expect, it, vi } from 'vitest'
 import { ada, renderApp, stubBackend } from '@/test/render'
+import { APP_NAME } from './appName'
 
 it('shows the landing page at /, with no navigation link in the header', async () => {
   stubBackend(null)
@@ -14,7 +15,7 @@ it('shows the landing page at /, with no navigation link in the header', async (
 it('shares the header and footer between public pages', async () => {
   stubBackend(null)
   renderApp('/nowhere')
-  expect(screen.getByRole('link', { name: 'App' })).toHaveAttribute('href', '/')
+  expect(screen.getByRole('link', { name: APP_NAME })).toHaveAttribute('href', '/')
   expect(screen.getByText(/All rights reserved/)).toBeInTheDocument()
   await screen.findByRole('button', { name: 'Sign in' })
 })
