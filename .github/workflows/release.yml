@@ -52,6 +52,8 @@ jobs:
       IMAGE_NAME: ghcr.io/${{ github.repository }}-${{ matrix.service }}
       CONTEXT: ${{ matrix.service }}
       TARGET: runtime
+      # A cached `apt-get upgrade` / `apk upgrade` layer would ship without the latest security fixes.
+      CACHE: false
       IMAGE_TAG: ${{ needs.release.outputs.version }}
       LATEST_TAG: ${{ github.ref_name == 'main' }}
       TAG_MAJOR_AND_MINOR: ${{ github.ref_name == 'main' }}
