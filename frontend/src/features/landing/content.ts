@@ -1,7 +1,7 @@
 import { GitBranch, Languages, Layout, Package, Server, ShieldCheck, type LucideIcon } from 'lucide-react'
 
 /**
- * What the landing page says. The texts are in src/i18n/locales/*.json under `landing.features.<key>`:
+ * What the landing page says. The texts are in src/i18n/locales/pages/*.json under `landing.features.<key>`:
  * add an entry here and its `title` / `description` in each language.
  */
 export const FEATURES: { key: string; icon: LucideIcon }[] = [

@@ -1,0 +1,41 @@
+{
+  "landing": {
+    "hero": {
+      "title": "Construisez votre prochaine application sur des bases solides",
+      "description": "Un backend, un frontend, l'authentification, la CI et les releases : tout est branché, il ne reste que votre produit à écrire.",
+      "cta": "Découvrir les fonctionnalités"
+    },
+    "features": {
+      "title": "Tout pour bien démarrer",
+      "description": "Chaque brique est petite, remplaçable et documentée.",
+      "backend": {
+        "title": "Backend FastAPI",
+        "description": "API Python typée avec uv, tests et couverture prêts à l'emploi."
+      },
+      "frontend": {
+        "title": "Frontend React",
+        "description": "Vite, Tailwind CSS et des composants shadcn/ui que vous possédez et modifiez."
+      },
+      "auth": {
+        "title": "Connexion sécurisée",
+        "description": "Un backend-for-frontend compatible avec tout fournisseur OpenID Connect : les tokens n'atteignent jamais le navigateur."
+      },
+      "releases": {
+        "title": "Releases par service",
+        "description": "Un changelog et une version pour chaque service, plus une release globale."
+      },
+      "i18n": {
+        "title": "Multilingue",
+        "description": "Anglais et français inclus, un fichier JSON par langue."
+      },
+      "containers": {
+        "title": "Conteneurs",
+        "description": "Images Docker construites, scannées et publiées à chaque release."
+      }
+    }
+  },
+  "appHome": {
+    "welcome": "Bienvenue, {{name}}",
+    "empty": "Rien ici pour l'instant : c'est ici que commence votre produit."
+  }
+}
