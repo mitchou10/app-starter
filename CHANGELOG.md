@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.10.0](https://github.com/mitchou10/app-starter/compare/v0.9.0...v0.10.0) (2026-12-22)
+
+
+### Features
+
+* add a helm chart, released with the application ([cbdad65](https://github.com/mitchou10/app-starter/commit/cbdad658c2b00a51d199ae4f98213909952eedd5))
+
+
+### Bug Fixes
+
+* let nginx accept the screenshots sent with a feedback ([73ac9f9](https://github.com/mitchou10/app-starter/commit/73ac9f9e29e25842dae94a7e4d596bfbb49acc65))
+
 ## [0.9.0](https://github.com/mitchou10/app-starter/compare/v0.8.0...v0.9.0) (2026-12-22)
 
 
