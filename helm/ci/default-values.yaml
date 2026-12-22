@@ -1,0 +1,6 @@
+# What chart-testing needs to render the chart: the required values, with throwaway content.
+publicUrl: https://app.example.com
+oidc:
+  issuer: https://keycloak.example.com/realms/app
+secrets:
+  loginStateSecret: not-a-real-secret-only-for-the-ci

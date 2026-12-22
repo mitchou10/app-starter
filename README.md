@@ -4,6 +4,7 @@ Template for new applications: a FastAPI backend, a React frontend, and a CI/CD 
 workflows of [Mitchou10/github-workflow](https://github.com/Mitchou10/github-workflow).
 
 ```
+helm/       Helm chart to deploy both (same version as the application)
 backend/    FastAPI + uv        (own version, own CHANGELOG.md)
 frontend/   React + Vite + pnpm + Tailwind + shadcn/ui + i18next   (own version, own CHANGELOG.md)
 .github/
@@ -21,6 +22,15 @@ frontend/   React + Vite + pnpm + Tailwind + shadcn/ui + i18next   (own version,
 4. Branch protection on `main` and `dev`: require the single `gate` check.
 5. Optional: add `APP_CLIENT_ID` / `APP_PRIVATE_KEY` secrets and uncomment `secrets:` in `release.yml`
    so release PRs trigger the CI.
+
+## Deployment
+
+The chart in [`helm/`](helm/README.md) deploys the frontend and the backend (migrations included), with PostgreSQL and
+RustFS by default. The identity provider is yours.
+
+The chart has the version of the application: release-please writes it in `helm/Chart.yaml` in the release pull request,
+and the release publishes the chart to `oci://ghcr.io/<owner>/charts/app-starter`. When using the template, rename the chart in `helm/Chart.yaml` and the
+images in `helm/values.yaml`.
 
 ## Local development
 

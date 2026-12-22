@@ -74,6 +74,19 @@ jobs:
       TARGET: ghcr.io/${{ github.repository }}-${{ matrix.service }}:${{ needs.release.outputs.version }}
       CATEGORY: trivy-${{ matrix.service }}
 
+  # The chart (helm/) of the same release: release-please wrote its version and appVersion in the release pull
+  # request. Published once both images exist, to oci://ghcr.io/<owner>/charts/<name of Chart.yaml>.
+  release-chart:
+    needs: [release, build]
+    if: needs.release.outputs.release-created == 'true'
+    uses: Mitchou10/github-workflow/.github/workflows/release-helm.yml@v0
+    permissions:
+      contents: read
+      packages: write
+    with:
+      CHART_PATH: helm
+      REPOSITORY: ${{ github.repository_owner }}/charts
+
   # Must be the LAST job: keeps dev = main + unreleased work after a release.
   sync-prerelease-branch:
     needs: [release, build, scan-images]

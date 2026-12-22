@@ -1,0 +1,16 @@
+apiVersion: v2
+name: app-starter
+type: application
+version: 0.9.0
+appVersion: "0.9.0"
+description: A Helm chart to deploy app-starter.
+kubeVersion: ">=1.25.0-0"
+dependencies:
+  - name: postgres
+    version: 0.19.6
+    repository: oci://registry-1.docker.io/cloudpirates
+    condition: postgres.enabled
+  - name: rustfs
+    version: 0.10.0
+    repository: oci://registry-1.docker.io/cloudpirates
+    condition: rustfs.enabled
