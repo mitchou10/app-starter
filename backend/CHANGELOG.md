@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.0](https://github.com/mitchou10/app-starter/compare/backend-v0.6.0...backend-v0.7.0) (2026-12-22)
+
+
+### Features
+
+* add the contact page, editable by admins ([aa1a878](https://github.com/mitchou10/app-starter/commit/aa1a8781b176038cbccf2b23c8804b3eee1e19bf))
+
 ## [0.6.0](https://github.com/mitchou10/app-starter/compare/backend-v0.5.1...backend-v0.6.0) (2026-12-22)
 
 
