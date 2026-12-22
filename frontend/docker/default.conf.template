@@ -2,6 +2,8 @@ server {
   listen 8080;
   root /usr/share/nginx/html;
   index index.html;
+  # Screenshots sent with a feedback: 5 files of 5 MB, well over the 1 MB nginx accepts by default.
+  client_max_body_size 30m;
 
   location /api/ {
     proxy_pass ${BACKEND_URL};
