@@ -151,6 +151,18 @@ change).
 - **Errors** are raised by the services (`services/errors.py`) and turned into status codes in one place,
   `routers/errors.py`.
 
+### Legal pages
+
+The terms of use and the privacy policy are public pages (`/terms`, `/privacy`), linked from the footer. Their text is
+in the `legal_documents` table, one row per page and language, in Markdown. Admins rewrite it from the profile menu
+(*Administration* > *Legal pages*). The migration ships a **template to complete** (the parts between brackets): it is
+not legal advice.
+
+| Who | Route |
+| --- | --- |
+| Everybody, logged in or not | `GET /api/legal/{terms,privacy}/{en,fr}` |
+| Admins | `PUT /api/admin/legal/{terms,privacy}/{en,fr}` (`title`, `content`) |
+
 ### Notifications API
 
 Short messages that applications send to users, read in the app. Nothing leaves the app: no e-mail, no push. One page

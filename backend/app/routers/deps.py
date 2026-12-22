@@ -13,6 +13,7 @@ from app.repositories.feedback_attachments import FeedbackAttachmentRepository
 from app.repositories.feedback_messages import FeedbackMessageRepository
 from app.repositories.feedback_statuses import FeedbackStatusRepository
 from app.repositories.feedback_types import FeedbackTypeRepository
+from app.repositories.legal_documents import LegalDocumentRepository
 from app.repositories.notifications import NotificationRepository
 from app.repositories.user_profile import UserProfileRepository
 from app.services.access import FeedbackAccess
@@ -21,6 +22,7 @@ from app.services.attachments import AttachmentService
 from app.services.feedback import FeedbackService
 from app.services.feedback_statuses import FeedbackStatusService
 from app.services.feedback_types import FeedbackTypeService
+from app.services.legal import LegalService
 from app.services.messages import MessageService
 from app.services.notifications import NotificationService
 from app.services.profile import ProfileService
@@ -109,3 +111,10 @@ def get_notification_service(db: DB) -> NotificationService:
 
 
 NotificationServiceDep = Annotated[NotificationService, Depends(get_notification_service)]
+
+
+def get_legal_service(db: DB) -> LegalService:
+    return LegalService(LegalDocumentRepository(db))
+
+
+LegalServiceDep = Annotated[LegalService, Depends(get_legal_service)]

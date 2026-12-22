@@ -22,10 +22,10 @@ from app.db import get_db  # noqa: E402
 from app.main import app  # noqa: E402
 from app.storage import StoredObject, get_store  # noqa: E402
 
-SEEDED = ("feedback_types", "feedback_statuses")
+SEEDED = ("feedback_types", "feedback_statuses", "legal_documents")
 RESET = (
     "TRUNCATE feedback_attachments, feedback_messages, feedbacks, feedback_types, feedback_statuses, "
-    "user_profiles, notifications"
+    "user_profiles, notifications, legal_documents"
 )
 
 
