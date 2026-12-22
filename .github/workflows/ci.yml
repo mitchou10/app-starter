@@ -40,6 +40,8 @@ jobs:
           - 'docker-compose.test.yaml'
         frontend:
           - 'frontend/**'
+        helm:
+          - 'helm/**'
         ci:
           - '.github/**'
       ALWAYS: ci # a change to the workflows re-runs everything
@@ -140,6 +142,18 @@ jobs:
       CONTEXT: frontend
       TARGET: runtime
 
+  # ---- Helm chart ----
+  lint-helm:
+    needs: paths
+    if: contains(fromJSON(needs.paths.outputs.changed), 'helm')
+    uses: Mitchou10/github-workflow/.github/workflows/lint-helm.yml@v0
+    permissions:
+      contents: read
+    with:
+      CHART_DIRS: .
+      LINT_DOCS: true # helm/README.md is what helm-docs generates
+      DOCS_DIR: helm
+
   # The only check to require in the branch protection: a skipped job counts as passed.
   gate:
     if: ${{ always() }}
@@ -155,6 +169,7 @@ jobs:
       - backend-image
       - frontend
       - frontend-image
+      - lint-helm
     uses: Mitchou10/github-workflow/.github/workflows/status-gate.yml@v0
     with:
       NEEDS: ${{ toJSON(needs) }}

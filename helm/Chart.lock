@@ -1,0 +1,9 @@
+dependencies:
+- name: postgres
+  repository: oci://registry-1.docker.io/cloudpirates
+  version: 0.19.6
+- name: rustfs
+  repository: oci://registry-1.docker.io/cloudpirates
+  version: 0.10.0
+digest: sha256:da542dc3a69a8e628c287a8ab2ceefbc51fb2c7b6d57fb0c42fa8aa6ac12cced
+generated: "2026-12-22T14:18:41.39060701+01:00"

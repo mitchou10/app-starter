@@ -1,0 +1,136 @@
+# -- Name used in place of the chart name.
+nameOverride: ""
+# -- Full name of the resources, in place of `<release>-<chart>`.
+fullnameOverride: ""
+
+# -- (required) Address the users reach the application on, without a trailing slash, e.g. `https://app.example.com`.
+# Register `<publicUrl>/api/auth/callback` in the identity provider.
+publicUrl: ""
+
+# -- Secrets the images are pulled with (`[{name: my-secret}]`), when the registry is private.
+imagePullSecrets: []
+
+oidc:
+  # -- (required) Issuer of the OpenID Connect provider, e.g. `https://keycloak.example.com/realms/app`.
+  issuer: ""
+  # -- Where the backend reads the discovery document, when it does not reach the provider on its public address.
+  discoveryUrl: ""
+  # -- Client registered in the provider.
+  clientId: app-backend
+  # -- Where the roles are in the claims. `realm_access.roles` for a default Keycloak.
+  rolesClaim: roles
+  # -- Role that makes a user an admin.
+  adminRole: admin
+
+secrets:
+  # -- Name of a Secret you manage, used instead of the one the chart creates. It holds `LOGIN_STATE_SECRET`,
+  # `OIDC_CLIENT_SECRET`, optionally `NOTIFICATION_API_KEYS`, and `DATABASE_URL` / `AWS_ACCESS_KEY_ID` /
+  # `AWS_SECRET_ACCESS_KEY` for an external database or object storage.
+  existingSecret: ""
+  # -- (required without `existingSecret`) Signs the login cookie: a long random string.
+  loginStateSecret: ""
+  # -- Secret of the OIDC client.
+  oidcClientSecret: ""
+  # -- Applications allowed to emit notifications, as `name=key` pairs separated by commas.
+  notificationApiKeys: ""
+
+backend:
+  image:
+    # -- Backend image.
+    repository: ghcr.io/mitchou10/app-starter-backend
+    # -- Tag, the `appVersion` of the chart by default.
+    tag: ""
+    # -- Pull policy.
+    pullPolicy: IfNotPresent
+  # -- Other environment variables, as `NAME: value` (see the settings in the README of the project).
+  env: {}
+  # -- Resources of the backend and of its migrations.
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      memory: 512Mi
+  # -- Annotations of the pod.
+  podAnnotations: {}
+  # -- Node selector.
+  nodeSelector: {}
+  # -- Tolerations.
+  tolerations: []
+  # -- Affinity.
+  affinity: {}
+
+frontend:
+  # -- Number of frontend pods.
+  replicaCount: 1
+  image:
+    # -- Frontend image.
+    repository: ghcr.io/mitchou10/app-starter-frontend
+    # -- Tag, the `appVersion` of the chart by default.
+    tag: ""
+    # -- Pull policy.
+    pullPolicy: IfNotPresent
+  # -- Resources of the frontend.
+  resources:
+    requests:
+      cpu: 20m
+      memory: 32Mi
+    limits:
+      memory: 128Mi
+  # -- Annotations of the pod.
+  podAnnotations: {}
+  # -- Node selector.
+  nodeSelector: {}
+  # -- Tolerations.
+  tolerations: []
+  # -- Affinity.
+  affinity: {}
+
+ingress:
+  # -- Expose the application through an Ingress, on the host of `publicUrl`.
+  enabled: false
+  # -- Ingress class.
+  className: ""
+  # -- Annotations. With ingress-nginx, keep the body size: screenshots are larger than its 1 MB default.
+  annotations:
+    nginx.ingress.kubernetes.io/proxy-body-size: 30m
+  # -- TLS secret of the host; empty means no TLS section.
+  tlsSecretName: ""
+
+externalDatabase:
+  # -- Used when `postgres.enabled` is false: `postgresql+asyncpg://user:password@host:5432/db`.
+  url: ""
+
+externalS3:
+  # -- Used when `rustfs.enabled` is false: address of the S3-compatible service.
+  endpointUrl: ""
+  # -- Its access key.
+  accessKeyId: ""
+  # -- Its secret key.
+  secretAccessKey: ""
+
+s3:
+  # -- Bucket, created on first use.
+  bucket: app
+  # -- Region.
+  region: us-east-1
+
+postgres:
+  # -- Deploy PostgreSQL with the application (cloudpirates/postgres, its values go here).
+  enabled: true
+  auth:
+    # -- Database created for the application.
+    database: app
+
+rustfs:
+  # -- Deploy RustFS with the application (cloudpirates/rustfs, its values go here).
+  enabled: true
+  config:
+    # -- Log level of RustFS.
+    logLevel: info
+  ingress:
+    # -- The storage is internal: only the backend talks to it.
+    enabled: false
+  consoleIngress:
+    # -- Same for its console.
+    enabled: false

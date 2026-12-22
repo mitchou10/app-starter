@@ -1,0 +1,32 @@
+{{- if .Values.ingress.enabled }}
+{{- $host := (urlParse .Values.publicUrl).hostname }}
+# Everything goes to the frontend, which passes /api on to the backend.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: {{ include "app.fullname" . }}
+  labels: {{- include "app.labels" (dict "root" . "component" "frontend") | nindent 4 }}
+  {{- with .Values.ingress.annotations }}
+  annotations: {{- toYaml . | nindent 4 }}
+  {{- end }}
+spec:
+  {{- with .Values.ingress.className }}
+  ingressClassName: {{ . }}
+  {{- end }}
+  {{- with .Values.ingress.tlsSecretName }}
+  tls:
+    - secretName: {{ . }}
+      hosts: [{{ $host | quote }}]
+  {{- end }}
+  rules:
+    - host: {{ $host | quote }}
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: {{ include "app.componentFullname" (dict "root" . "component" "frontend") }}
+                port:
+                  name: http
+{{- end }}

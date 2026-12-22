@@ -1,0 +1,9 @@
+{{ .Chart.Name }} {{ .Chart.AppVersion }} is being deployed: {{ .Values.publicUrl }}
+
+Register this callback in your identity provider (client `{{ .Values.oidc.clientId }}`):
+  {{ .Values.publicUrl | trimSuffix "/" }}/api/auth/callback
+{{- if not .Values.ingress.enabled }}
+
+No Ingress was created. To try it locally:
+  kubectl -n {{ .Release.Namespace }} port-forward svc/{{ include "app.componentFullname" (dict "root" . "component" "frontend") }} 8080:8080
+{{- end }}

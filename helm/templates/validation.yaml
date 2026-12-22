@@ -1,0 +1,13 @@
+{{- /* Renders nothing: fails early, with a sentence, on values the application cannot run with. */}}
+{{- $_ := required "publicUrl is required" .Values.publicUrl }}
+{{- $_ := required "oidc.issuer is required" .Values.oidc.issuer }}
+{{- if not .Values.secrets.existingSecret }}
+{{- $_ := required "secrets.loginStateSecret (or secrets.existingSecret) is required" .Values.secrets.loginStateSecret }}
+{{- if not .Values.postgres.enabled }}
+{{- $_ := required "externalDatabase.url is required when postgres is disabled" .Values.externalDatabase.url }}
+{{- end }}
+{{- if not .Values.rustfs.enabled }}
+{{- $_ := required "externalS3.accessKeyId is required when rustfs is disabled" .Values.externalS3.accessKeyId }}
+{{- $_ := required "externalS3.secretAccessKey is required when rustfs is disabled" .Values.externalS3.secretAccessKey }}
+{{- end }}
+{{- end }}
