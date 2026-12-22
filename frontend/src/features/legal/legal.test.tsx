@@ -10,6 +10,7 @@ it('shows a legal page to a visitor, reached from the footer', async () => {
   const router = renderApp('/')
   const footer = screen.getByRole('navigation', { name: 'Legal information' })
   expect(within(footer).getByRole('link', { name: 'Privacy policy' })).toHaveAttribute('href', '/privacy')
+  expect(within(footer).getByRole('link', { name: 'Contact' })).toHaveAttribute('href', '/contact')
   await userEvent.click(within(footer).getByRole('link', { name: 'Terms and conditions' }))
   expect(router.state.location.pathname).toBe('/terms')
   expect(await screen.findByRole('heading', { name: 'Purpose' })).toBeInTheDocument()

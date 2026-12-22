@@ -7,11 +7,11 @@ from app.models.base import Base
 
 
 class LegalDocument(Base):
-    """A legal page (terms of use, privacy policy) in one language: one row each, edited by the admins."""
+    """A page of the footer (terms, privacy, contact) in one language: one row each, edited by the admins."""
 
     __tablename__ = "legal_documents"
     __table_args__ = (
-        CheckConstraint("slug IN ('terms', 'privacy')", name="slug"),
+        CheckConstraint("slug IN ('terms', 'privacy', 'contact')", name="slug"),
         CheckConstraint("locale IN ('en', 'fr')", name="locale"),
     )
 

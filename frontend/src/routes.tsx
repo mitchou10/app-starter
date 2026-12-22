@@ -28,6 +28,7 @@ export const routes: RouteObject[] = [
       { index: true, element: <LandingPage /> },
       { path: 'terms', element: <LegalPage key="terms" slug="terms" /> },
       { path: 'privacy', element: <LegalPage key="privacy" slug="privacy" /> },
+      { path: 'contact', element: <LegalPage key="contact" slug="contact" /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

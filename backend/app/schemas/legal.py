@@ -3,7 +3,7 @@ from typing import Annotated, Literal
 
 from pydantic import BaseModel, ConfigDict, StringConstraints
 
-LegalSlug = Literal["terms", "privacy"]
+LegalSlug = Literal["terms", "privacy", "contact"]
 Locale = Literal["en", "fr"]
 
 
