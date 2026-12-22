@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/mitchou10/app-starter/compare/frontend-v0.8.0...frontend-v0.8.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* let nginx accept the screenshots sent with a feedback ([73ac9f9](https://github.com/mitchou10/app-starter/commit/73ac9f9e29e25842dae94a7e4d596bfbb49acc65))
+
 ## [0.8.0](https://github.com/mitchou10/app-starter/compare/frontend-v0.7.0...frontend-v0.8.0) (2026-12-22)
 
 
