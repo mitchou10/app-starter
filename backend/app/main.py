@@ -6,12 +6,14 @@ from app.config import settings
 from app.routers import (
     admin_feedback,
     admin_feedback_references,
+    admin_legal,
     emit,
     feedback,
     feedback_attachments,
     feedback_messages,
     feedback_references,
     health,
+    legal,
     notifications,
     profile,
 )
@@ -35,6 +37,8 @@ app.include_router(auth_router)
 register_error_handlers(app)
 
 app.include_router(health.router)
+app.include_router(legal.router)
+app.include_router(admin_legal.router)
 app.include_router(profile.router)
 app.include_router(feedback_references.router)
 app.include_router(admin_feedback_references.router)

@@ -19,7 +19,8 @@
   "appNav": {
     "home": "Accueil",
     "toggle": "Afficher ou masquer la barre latérale",
-    "adminFeedback": "Gérer les retours"
+    "adminFeedback": "Gérer les retours",
+    "adminLegal": "Pages légales"
   },
   "userMenu": {
     "open": "Ouvrir le menu utilisateur",
@@ -195,5 +196,20 @@
     "count": "{{shown}} sur {{total}}",
     "more": "Afficher {{count}} de plus",
     "loading": "Chargement..."
+  },
+  "legal": {
+    "nav": "Informations légales",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Politique de confidentialité",
+    "updatedAt": "Dernière mise à jour : {{date}}",
+    "admin": {
+      "title": "Pages légales",
+      "description": "Chaque langue se modifie séparément. Enregistrez avant de changer de page ou de langue.",
+      "pageTitle": "Titre",
+      "content": "Contenu",
+      "markdown": "Format Markdown : ## pour un intertitre, - pour une liste.",
+      "save": "Enregistrer",
+      "saved": "Enregistré"
+    }
   }
 }

@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Outlet } from 'react-router'
 import { FeedbackLauncher } from '@/features/feedback/components/FeedbackLauncher'
 import { FeedbackDialogProvider } from '@/features/feedback/FeedbackDialogProvider'
+import { LegalLinks } from '@/features/legal/LegalLinks'
 import { useUnreadCount } from '@/features/notifications/api/notifications'
 import { SidebarInset, SidebarProvider, SidebarTrigger } from '@/components/ui/sidebar'
 import { TooltipProvider } from '@/components/ui/tooltip'
@@ -28,6 +29,9 @@ export function AppLayout() {
           <main className="flex-1">
             <Outlet />
           </main>
+          <footer className="border-t px-4 py-4 text-sm text-muted-foreground">
+            <LegalLinks />
+          </footer>
         </SidebarInset>
       </SidebarProvider>
     </TooltipProvider>

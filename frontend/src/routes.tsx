@@ -5,6 +5,8 @@ import { AdminFeedbackPage } from '@/features/feedback/pages/AdminFeedbackPage'
 import { MyFeedbackPage } from '@/features/feedback/pages/MyFeedbackPage'
 import { NotificationsPage } from '@/features/notifications/pages/NotificationsPage'
 import { LandingPage } from '@/features/landing/LandingPage'
+import { AdminLegalPage } from '@/features/legal/AdminLegalPage'
+import { LegalPage } from '@/features/legal/LegalPage'
 import { AppLayout } from '@/layouts/AppLayout'
 import { RootLayout } from '@/layouts/RootLayout'
 import { AppHomePage } from '@/pages/AppHomePage'
@@ -24,6 +26,8 @@ export const routes: RouteObject[] = [
     element: <RootLayout />,
     children: [
       { index: true, element: <LandingPage /> },
+      { path: 'terms', element: <LegalPage key="terms" slug="terms" /> },
+      { path: 'privacy', element: <LegalPage key="privacy" slug="privacy" /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },
@@ -43,6 +47,7 @@ export const routes: RouteObject[] = [
             children: [
               { path: 'admin/feedback', element: <AdminFeedbackPage view="feedback" /> },
               { path: 'admin/feedback/settings', element: <AdminFeedbackPage view="settings" /> },
+              { path: 'admin/legal', element: <AdminLegalPage /> },
               { path: 'admin/feedback/:id', element: <AdminFeedbackPage view="feedback" /> },
             ],
           },

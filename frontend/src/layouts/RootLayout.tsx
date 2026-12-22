@@ -5,6 +5,7 @@ import { AuthButton } from '@/components/AuthButton'
 import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { Footer } from '@/features/landing/Footer'
 import { Header } from '@/features/landing/Header'
+import { LegalLinks } from '@/features/legal/LegalLinks'
 import { NAV } from './nav'
 import { ScrollToHash } from './ScrollToHash'
 
@@ -22,7 +23,10 @@ export function RootLayout() {
       <main>
         <Outlet />
       </main>
-      <Footer>{t('footer', { year: new Date().getFullYear() })}</Footer>
+      <Footer>
+        <LegalLinks />
+        <p>{t('footer', { year: new Date().getFullYear() })}</p>
+      </Footer>
     </>
   )
 }

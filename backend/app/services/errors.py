@@ -28,6 +28,11 @@ class AvatarNotFound(ProfileError):
     message = "No profile photo"
 
 
+# ---- legal pages
+class LegalDocumentNotFound(ServiceError):
+    message = "This page does not exist"
+
+
 # ---- feedback
 class FeedbackNotFound(ServiceError):
     """Also used when the feedback exists but the user may not see it: it must look like it does not exist."""

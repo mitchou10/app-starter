@@ -19,7 +19,8 @@
   "appNav": {
     "home": "Home",
     "toggle": "Toggle the sidebar",
-    "adminFeedback": "Manage feedback"
+    "adminFeedback": "Manage feedback",
+    "adminLegal": "Legal pages"
   },
   "userMenu": {
     "open": "Open the user menu",
@@ -195,5 +196,20 @@
     "count": "{{shown}} of {{total}}",
     "more": "Show {{count}} more",
     "loading": "Loading..."
+  },
+  "legal": {
+    "nav": "Legal information",
+    "terms": "Terms and conditions",
+    "privacy": "Privacy policy",
+    "updatedAt": "Last updated: {{date}}",
+    "admin": {
+      "title": "Legal pages",
+      "description": "Each language is edited on its own. Save before switching page or language.",
+      "pageTitle": "Title",
+      "content": "Content",
+      "markdown": "Markdown: ## for a heading, - for a list.",
+      "save": "Save",
+      "saved": "Saved"
+    }
   }
 }
