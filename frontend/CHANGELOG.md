@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.0](https://github.com/mitchou10/app-starter/compare/frontend-v0.6.0...frontend-v0.7.0) (2026-12-22)
+
+
+### Features
+
+* add the terms and privacy pages, editable by admins ([ad3a615](https://github.com/mitchou10/app-starter/commit/ad3a61509e1915da1735efa83276c3f187390aa5))
+
 ## [0.6.0](https://github.com/mitchou10/app-starter/compare/frontend-v0.5.1...frontend-v0.6.0) (2026-12-17)
 
 

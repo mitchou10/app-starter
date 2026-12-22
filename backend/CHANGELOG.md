@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/mitchou10/app-starter/compare/backend-v0.5.1...backend-v0.6.0) (2026-12-22)
+
+
+### Features
+
+* add the terms and privacy pages, editable by admins ([ad3a615](https://github.com/mitchou10/app-starter/commit/ad3a61509e1915da1735efa83276c3f187390aa5))
+
 ## [0.5.1](https://github.com/mitchou10/app-starter/compare/backend-v0.5.0...backend-v0.5.1) (2026-12-17)
 
 
