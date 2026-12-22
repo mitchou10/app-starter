@@ -5,7 +5,7 @@ ADMIN = "/api/admin/legal/terms/fr"
 NEW = {"title": " Nos conditions ", "content": "## Objet\n\nTexte."}
 
 
-@pytest.mark.parametrize("slug", ["terms", "privacy"])
+@pytest.mark.parametrize("slug", ["terms", "privacy", "contact"])
 @pytest.mark.parametrize("locale", ["en", "fr"])
 async def test_every_page_exists_and_is_read_without_login(client, slug, locale) -> None:
     response = await client.get(f"/api/legal/{slug}/{locale}")

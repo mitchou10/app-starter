@@ -2,7 +2,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { api } from '@/lib/api'
 import type { Language } from '@/i18n'
 
-export const LEGAL_PAGES = ['terms', 'privacy'] as const
+export const LEGAL_PAGES = ['terms', 'privacy', 'contact'] as const
 export type LegalSlug = (typeof LEGAL_PAGES)[number]
 
 export interface LegalDocument {
