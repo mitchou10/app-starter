@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.1-rc.1](https://github.com/mitchou10/app-starter/compare/v0.9.1-rc...v0.9.1-rc.1) (2027-01-01)
+
+
+### Dependencies
+
+* bump the npm group in /frontend with 7 updates ([62dd178](https://github.com/mitchou10/app-starter/commit/62dd1786ba4c60ea2edbfa8a8a88c52485177d87))
+* bump the python group in /backend with 3 updates ([e53f024](https://github.com/mitchou10/app-starter/commit/e53f02453ada73de9c07763f01608cc6b15701f0))
+
 ## [0.9.1-rc](https://github.com/mitchou10/app-starter/compare/v0.9.0...v0.9.1-rc) (2026-12-24)
 
 
